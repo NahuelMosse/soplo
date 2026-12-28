@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soplo · Lámparas de vidrio soplado a mano, Buenos Aires</title>
+<meta name="description" content="Lámparas colgantes de vidrio soplado a mano en Barracas, Buenos Aires. Seis modelos, una sola de cada una, desde $264.000.">
+<meta name="theme-color" content="#011a5b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soplo, lámparas de vidrio soplado a mano">
+<meta property="og:description" content="Seis lámparas colgantes de vidrio de color, hechas en Barracas. Una sola de cada una, desde $264.000.">
+<meta property="og:url" content="https://nahuelmosse.github.io/soplo/">
+<meta property="og:image" content="https://nahuelmosse.github.io/soplo/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/casa-off.webp" as="image">
+<link rel="stylesheet" href="soplo.css">
+</head>
+<body>
+<a class="skip" href="#seis">Ir a las lámparas</a>
+<div class="sky" aria-hidden="true"></div>
+<p class="sign" aria-hidden="true"><span>Soplo</span></p>
+<canvas id="stage" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a class="mark" href="#inicio" aria-label="Soplo, inicio">Soplo</a>
+  <nav aria-label="Secciones"><a href="#amber">Las casas</a><a href="#seis">Medidas</a><a href="#encargo">Envíos</a></nav>
+  <a class="buy" href="#encargo">Encargar</a>
+</header>
+
+<main>
+<h1 class="sr">Soplo, lámparas de vidrio soplado</h1>
+<div class="track" id="inicio">
+  <div class="pin">
+    <section class="scene hero" data-s="casa">
+      <div class="foot">
+        <p class="what">Lámparas de vidrio de color, hechas a mano en Barracas.</p>
+        <p class="why">Seis modelos, una sola de cada una. Desde $264.000.</p>
+        <a class="btn" href="#amber">Entrar a verlas</a>
+      </div>
+    </section>
+    <div class="wins" id="wins"></div>
+    <p class="hint">Cada ventana encendida es una de las seis. Tocá una y entrá.</p>
+    <div id="homes"></div>
+  </div>
+</div>
+
+<div class="campo" id="campo">
+  <canvas id="light" aria-hidden="true"></canvas>
+  <section class="seis" id="seis" aria-labelledby="h-seis">
+    <h2 id="h-seis">Las seis, en escala</h2>
+    <p class="lead">Vienen con dos metros de cable de tela, foco LED cálido y taco del 8.</p>
+    <ul id="six"></ul>
+  </section>
+  <section class="una" id="una" aria-labelledby="name">
+    <img class="borde" id="borde" src="img/borde-amber.webp" alt="" width="1536" height="1024">
+    <div class="una-copy">
+      <h2 id="name">Globo ámbar</h2>
+      <p id="day"></p>
+      <p class="fine" id="size"></p>
+      <div class="act"><strong id="price"></strong><a class="btn" href="#encargo">Quiero esta</a></div>
+    </div>
+    <p class="tip">Empujala</p>
+  </section>
+</div>
+
+<section class="order" id="encargo" aria-labelledby="h-order">
+  <img class="caja" src="img/caja.webp" width="1254" height="1254" loading="lazy" alt="Dos manos abren la caja de una lámpara de vidrio ámbar, entre papel de seda y viruta">
+  <form id="ticket" novalidate>
+    <h2 id="h-order">Si llega rota, te devolvemos la plata</h2>
+    <label class="field">Tu lámpara<select id="pick"></select></label>
+    <fieldset>
+      <legend>Cómo te llega</legend>
+      <label><input type="radio" name="ship" value="0" checked><span>La busco en el taller</span><b>sin cargo</b></label>
+      <label><input type="radio" name="ship" value="18000"><span>Capital y GBA</span><b>$18.000</b></label>
+      <label><input type="radio" name="ship" value="34000"><span>Resto del país</span><b>$34.000</b></label>
+    </fieldset>
+    <label class="field">Tu WhatsApp<input id="tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="11 5555 5555" aria-describedby="tel-err"></label>
+    <p class="err" id="tel-err" role="alert"></p>
+    <div class="pay"><p class="total"><small>Total</small><strong id="total"></strong></p>
+    <button class="btn" type="submit">Reservarla por 48 horas</button></div>
+    <p class="done" id="done" role="status">No pagás nada ahora. Te escribimos, arreglamos la entrega y ahí se paga.</p>
+  </form>
+</section>
+<div class="picker" role="group" aria-label="Las seis lámparas" hidden></div>
+</main>
+
+<footer class="end" id="fin">
+  <div class="wins" id="offs"></div>
+  <div class="endcopy">
+    <p class="bye" id="bye" role="status">El último apaga la luz.</p>
+    <p>Taller en Barracas, Buenos Aires. Martes a sábado, de 9 a 17.</p>
+    <p class="note">Soplo es una marca inventada para mostrar una página. Los precios son de ejemplo, el pedido no se envía y las fotos están hechas con IA.</p>
+  </div>
+</footer>
+
+<script type="module" src="soplo.js"></script>
+</body>
+</html>
